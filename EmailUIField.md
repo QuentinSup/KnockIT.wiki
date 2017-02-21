@@ -2,9 +2,9 @@
 
 - id/text
 - defaultValue
-- isRequired
-- isReadOnly
+- isRequired (optional, default is true)
+- isReadOnly (optional, default is false)
 
 ```typescript
-var email = new EmailUIField('Email', null, true, false);
+var email = new EmailUIField('Email', null);
 ```
